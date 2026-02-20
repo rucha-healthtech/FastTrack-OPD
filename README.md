@@ -30,7 +30,7 @@ FastTrack OPD provides:
 Figma (UI/UX Design)
 
 ## Figma Project Link
-Paste your Figma link here 
+https://www.figma.com/proto/xx6YrgD213gHE9xSiR4ouC/Fasttrack-OPD?node-id=0-1&t=PZOewXL4RzCm6at3-1
 
 ## Key Highlights
 - Patient-centric healthcare UX
@@ -39,5 +39,5 @@ Paste your Figma link here
 - Designed for elderly-friendly usability
 
 ## Designed By
-Dr Rucha Prashant Netke 
+Dr Rucha Prashant Netke,
 PGDM – Hospital & Health Management  
